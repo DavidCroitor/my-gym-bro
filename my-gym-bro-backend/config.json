@@ -1,0 +1,24 @@
+{
+    "host": "localhost",
+    "port": 4001,
+    "databaseConfig": {
+        "user": "bro",
+        "password": "bro",
+        "server": "localhost",
+        "database": "my_gym_bro",
+        "requestTimeout": 30000,
+        "options": {
+            "trustServerCertificate": true,
+            "enableArithAbort": false
+        },
+        "port": 1433,
+        "pool": {
+            "min": 3,
+            "max": 20,
+            "idleTimeoutMillis": 12000
+        }
+    },
+    "logoDirectoryPath": "logos",
+    "gymPhotosDirectoryPath": "gym-photos",
+    "reviewImgDirectoryPath": "reviewImg"
+}

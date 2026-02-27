@@ -1,0 +1,15 @@
+.more{
+    justify-self: center;
+}
+.more button{
+    border: none;
+    background-color: transparent;
+    font-size: medium;
+}
+.more button:hover{
+    color: blue;
+}
+.no-reviews{
+    color:  gray;
+    justify-items: center;
+}

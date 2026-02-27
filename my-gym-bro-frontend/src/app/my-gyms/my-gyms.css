@@ -1,0 +1,291 @@
+.my-gyms-layout {
+  display: grid;
+  grid-template-columns: minmax(480px, 60%) 1fr; 
+  column-gap: 12px;
+}
+
+
+.card-list {
+  flex: 0 0 60%;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-area {
+  width: 600px;
+  flex: 0 0 auto;
+  transform: translateX(-220px); 
+}
+
+
+.photo-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  animation: fadeIn 0.3s;
+  transform: none;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: none;
+}
+
+.modal-image {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  min-width: 300px;
+  min-height: 250px;
+  max-width: 80vw;
+  max-height: 80vh;
+}
+
+.close-modal {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.close-modal:hover {
+  transform: scale(1.2);
+}
+
+
+@media (max-width: 768px) {
+  .modal-content {
+    max-width: 98%;
+    max-height: 98%;
+    padding: 10px;
+  }
+  
+  .modal-image {
+    min-width: 250px;
+    min-height: 200px;
+  }
+  
+  .close-modal {
+    top: -50px;
+    right: -10px;
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .modal-image {
+    min-width: 500px;
+    min-height: 350px;
+  }
+}
+.background{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%;
+  
+}
+
+.gym-frame{
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 15px;
+    height: 600px;
+    width: 45%;
+    overflow-y: auto;
+}
+
+.tabs-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+}
+
+.tab{
+    background-color: rgb(255, 255, 255);
+    border: 0;
+    padding: 8px;
+    font-size: 20px;
+    border-bottom: 1px solid gray;
+    border-radius: 5px 5px 0px 0px;
+}
+
+.tab:hover{
+    cursor: pointer;
+    background-color: rgba(240, 240, 240, 0.5);
+}
+
+.active{
+    color: #007bff;
+    border-bottom: 2px solid #007bff; ;
+}
+
+.info-text{
+    font-size: 20px;
+    margin: 5px;
+}
+
+.gyms-list {
+    width: 55%;
+    height: 600px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #bbb transparent; 
+}
+
+
+.panel {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.gym-title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tabs-container {
+  display: flex;
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 16px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.tab:hover {
+  color: #1976d2;
+}
+
+.tab-active {
+  border-bottom: 3px solid #1976d2;
+  color: #1976d2;
+}
+
+.tab-content {
+  flex: 1;
+}
+
+
+
+.photo-container:hover {
+  transform: scale(1.05);
+}
+
+.photo-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.new-badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: #4CAF50;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+.empty-title {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+
+.add-photo-btn:hover {
+  background: #1976d2;
+  color: white;
+}
+
+
+/* .save-photo-btn:hover:not(:disabled) {
+  background: #1976d2;
+  color: white;
+}
+
+.save-photo-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #999;
+  color: #999;
+} */
+
+.save-message {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.save-message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.save-message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}

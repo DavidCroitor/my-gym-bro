@@ -1,0 +1,80 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('/assets/background-img.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+:root {
+  --primary-color: #605DC8;
+  --secondary-color: #8B89E6;
+  --accent-color: #e8e7fa;
+  --shadow-color: #E8E8E8;
+}
+
+button.primary {
+  padding: 10px;
+  border: solid 1px var(--primary-color);
+  background: var(--primary-color);
+  color: white;
+  border-radius: 8px;
+}
+
+button:hover, input::file-selector-button{
+  cursor: pointer;
+}
+
+.leaflet-popup-content-wrapper {
+    width: 300px;
+    height: 425px;
+}
+
+.leaflet-popup-content {
+    height: 100%;
+    width: 100%; 
+    padding: 10px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.uniformized-button {
+  background-color: #007bff !important; 
+  color: white !important;
+  padding: 12px 20px !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+
+.save-photo-button {
+  background-color: #007bff !important; 
+  color: white !important;
+  padding: 12px 20px !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+.uniformized-button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  background-color: #6c757d !important;
+}
+
+.uniformized-button:hover:not(:disabled) {
+  background-color: #0056b3 !important;
+}
+.photos-content .uniformized-button:first-of-type {
+    margin-right: 5px;
+}
+
+button[type="submit"],[type="reset"] {
+    margin-top: 5px;
+} 
+button[type="button"] {
+    margin-top: 5px;
+}

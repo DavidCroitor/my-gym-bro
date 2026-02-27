@@ -1,0 +1,92 @@
+.login-section, .register-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    margin: 40px auto; 
+    width: 100%; 
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold; 
+    margin-bottom: 5px;
+    display: block; 
+}
+
+input[type="text"],
+input[type="password"],
+select{
+    padding: 10px 12px;
+    border: 1px solid black;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #007bff; 
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); 
+}
+select {
+    appearance: none;
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+    padding-right: 30px;
+}
+input.is-invalid,
+select.is-invalid {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.password-info{
+    font-size: 10px;
+    font-style: italic;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+.error-message {
+    color: #dc3545; 
+    font-size: 0.85rem;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+button[type="submit"] {
+    background-color: #007bff; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3; 
+}
+
+#switch-forms-text {
+    text-align: center;
+    margin-top: 20px;
+    color: #007bff; 
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+#switch-forms-text:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+

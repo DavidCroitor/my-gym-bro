@@ -1,0 +1,13 @@
+.carousel {
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    width: 500px;
+    border: 15px solid #292828c8;
+    border-radius: 25px;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}

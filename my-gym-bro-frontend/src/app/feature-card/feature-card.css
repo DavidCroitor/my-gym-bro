@@ -1,0 +1,28 @@
+.card {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    padding: var(--content-padding);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #292828c8;
+    border-radius: 15px;
+    color: white;
+    border: 2px solid white;
+    width: 300px;
+    gap:20px;
+}
+
+.feature-icon{
+    max-width: 75px;
+}
+
+.feature-title{
+    font-size: 1.7rem;
+}
+
+.feature-description {
+    font-size: 0.9rem;
+    text-align: center;
+    
+}

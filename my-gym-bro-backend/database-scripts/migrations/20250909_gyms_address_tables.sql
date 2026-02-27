@@ -1,0 +1,23 @@
+
+if OBJECT_ID('Gyms') is null
+BEGIN
+	CREATE TABLE Gyms(
+		id INT PRIMARY KEY IDENTITY(1,1),
+		website NVARCHAR(2000),
+		[name] VARCHAR(100) NOT NULL,
+		logoPath NVARCHAR(300) NOT NULL,
+		userId INT FOREIGN KEY REFERENCES Users(id) ON DELETE CASCADE
+	);
+END
+
+if OBJECT_ID('Addresses') is null
+BEGIN
+	CREATE TABLE Addresses(
+		id INT PRIMARY KEY IDENTITY(1,1),
+		street VARCHAR(100),
+		nr INT NOT NULL,
+		gymsId INT FOREIGN KEY REFERENCES Gyms(id) ON DELETE CASCADE
+	);
+END
+
+

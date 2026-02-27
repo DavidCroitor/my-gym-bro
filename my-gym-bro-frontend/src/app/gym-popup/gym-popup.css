@@ -1,0 +1,138 @@
+
+.gym-popup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1.2rem;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+
+}
+.tab-content{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+}
+
+.img-container {
+    width: inherit;
+    height: 175px;
+}
+.gym-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+}
+
+.tabs-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+}
+
+.tab{
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid gray;
+    border-radius: 5px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.tab:hover{
+    cursor: pointer;
+    background-color: rgba(128, 128, 128, 0.197);
+}
+
+.active{
+    border-bottom: 2px solid #007bff; ;
+}
+
+.info-tab{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: auto;
+    gap: 5px;
+}
+.info-tab p{
+    margin-top: 0;
+}
+.info-tab h2{
+    padding: 5px;
+    margin-bottom: -15px;
+}
+
+
+.gym-website {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin: 5px;
+    display: block;
+    margin-top: -15px;
+}
+
+.gym-website:hover {
+    text-decoration: underline;
+}
+
+.address-text {
+    font-size: 0.9rem;
+    font-weight: lighter;
+    margin: 0 5px 15px 5px;
+    padding: 0;
+}
+.membership-section {
+    margin-top: 5px;
+}
+.memberships-text-area{
+    font-size: 0.9rem;
+    font-weight: lighter;
+    margin: 0 5px 15px 5px;
+    padding: 0;
+    line-height: 0.5;
+    margin-top: -6px;
+
+}
+
+.text-area{
+    width: 100%;
+    padding: 15px;
+    max-height: 200px;
+    overflow: auto;
+    font-size: 0.75rem;
+    box-sizing: border-box;
+}
+
+.review-tab{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: auto;
+    gap: 50px;
+}
+
+.post-review{
+    height: 150px;
+    width: 250px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.photos-tab {
+    padding: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.empty-photos {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin: 20px 0;
+}
+

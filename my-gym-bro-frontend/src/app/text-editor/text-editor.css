@@ -1,0 +1,20 @@
+:host ::ng-deep .NgxEditor__Content {
+  height: 300px;
+  padding: 25px;
+  overflow: auto;
+}
+
+button{
+  background-color: transparent;
+  margin-top: 10px;
+  font-size: 16px; 
+  color: black;
+  padding: 10px 22px;
+  border-radius: 8px;
+  float: right;
+}
+
+button:hover {
+  background-color: rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
